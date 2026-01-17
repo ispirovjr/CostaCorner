@@ -5,7 +5,7 @@ A Python package for creating beautiful corner plots (triangle plots) to visuali
 ![Python](https://img.shields.io/badge/python-3.8+-blue.svg)
 ![License](https://img.shields.io/badge/license-MIT-green.svg)
 
-Disclaimer: This package was vibe-coded with the use of the Claude Opus 4.5 (Thinking) AI agent integrated into the Antigravity VS Code fork. This code went through minimal human review and was made for proof of concept.
+Disclaimer: This package was vibe-coded with the use of the Claude Opus 4.5 (Thinking) AI agent integrated into the Antigravity VS Code fork. This code went through minimal human review and was made for proof of concept
 
 ## Overview
 
