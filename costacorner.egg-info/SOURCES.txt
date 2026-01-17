@@ -1,0 +1,16 @@
+README.md
+pyproject.toml
+costacorner/__init__.py
+costacorner/core.py
+costacorner/marginalize.py
+costacorner/plotting.py
+costacorner.egg-info/PKG-INFO
+costacorner.egg-info/SOURCES.txt
+costacorner.egg-info/dependency_links.txt
+costacorner.egg-info/requires.txt
+costacorner.egg-info/top_level.txt
+demo/demo_corner.py
+tests/__init__.py
+tests/test_corner.py
+tests/test_marginalize.py
+tests/test_plotting.py
